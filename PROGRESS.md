@@ -4,7 +4,7 @@
 
 **Current status:** ✅ **Day 1 DONE** (Phase 1 🔵 — pehla scratch agent LIVE) → Next: Day 2 (ReAct from scratch — Reason→Act→Observe)
 **Last updated:** 2026-08-03
-**⚠️ NEXT SESSION first task:** Day 1 `exercise.md` check karwao (Vijay ne solve karna hai), PHIR Day 2 shuru.
+**⚠️ NEXT SESSION first task:** Day 1 exercise DONE ✅ (A/B/C/D solved+checked). Seedha **Day 2 (ReAct from scratch — Reason→Act→Observe)** shuru karo.
 **⚠️ Handoff note:** Teaching style = concept-FIRST, then code; frontend (React/Angular/TS) analogies; Hinglish; never dump code without explaining "why". Go SLOW, let learner predict before revealing. **Learning code Vijay khud type karta hai** — main scaffold + guide karta hoon.
 **🔄 DYNAMIC roadmap:** Mentor ka Agentic course abhi LIVE hai. CONFIRMED zone (Day 1–~21) build kar sakte hain; jo mentor aage laayega woh LIVE zone me insert hoga. Watchlist = `docs/mentor-map.md`.
 **🔗 RAG reuse:** rag-mastery DONE (Day 23, capstone live) → Agentic RAG (Day 15-16) + memory-store (Day 12) us skill pe build karenge.
