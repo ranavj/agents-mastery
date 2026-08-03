@@ -3,7 +3,7 @@
 > **Learning AI Agents from scratch — through a frontend developer's lens.**
 > Every concept is first built in **pure Python by hand**, then compared with the real framework (LangGraph / CrewAI / MCP). No black boxes.
 
-[![Progress](https://img.shields.io/badge/Progress-Day%201-blue)]()
+[![Progress](https://img.shields.io/badge/Progress-Day%201%20done-brightgreen)]()
 [![Python](https://img.shields.io/badge/Python-3.9%2B-blue)]()
 [![Framework](https://img.shields.io/badge/Framework-LangGraph-green)]()
 [![Course](https://img.shields.io/badge/Course-LIVE%20(dynamic)-orange)]()

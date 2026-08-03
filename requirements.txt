@@ -1,6 +1,5 @@
 # Agents Mastery — dependencies (day-wise, kab/kyun aayi)
 
 # --- Day 1: scratch tool-calling loop (LLM client only, no framework) ---
-# openai            # agar OpenAI use karein
-# anthropic         # agar Claude use karein
+anthropic            # Claude (LOCKED Day 1 — rag-mastery jaisa hi)
 python-dotenv        # .env se API keys load karne ke liye

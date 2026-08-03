@@ -103,7 +103,7 @@ Ingredients = tools + LangGraph loop + 3-type memory + RAG + MCP + HITL → **po
 ---
 
 ## ⚙️ Conventions
-- **LLM:** OpenAI / Anthropic Claude (Day 1 pe lock)
+- **LLM:** ✅ Anthropic **Claude** (locked Day 1 — rag-mastery jaisa)
 - **Framework:** LangGraph (primary), CrewAI (compare), MCP (tools)
 - **Language:** Python for agent core, TypeScript+React/Angular for final UI
 - **Commit format:** `Day XX: <topic>` · **Each day:** scratch + library + notes + diagrams + exercise

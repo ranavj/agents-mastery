@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" font-family="system-ui, sans-serif">
+  <style>
+    .title{font-size:20px;font-weight:700;fill:#1e293b}
+    .lbl{font-size:14px;fill:#334155}
+    .small{font-size:12px;fill:#64748b}
+    .box{fill:#fff;stroke:#94a3b8;stroke-width:2;rx:10}
+    .llm{fill:#ede9fe;stroke:#7c3aed}
+    .tool{fill:#dcfce7;stroke:#16a34a}
+    .end{fill:#fee2e2;stroke:#dc2626}
+    .arr{stroke:#475569;stroke-width:2;fill:none;marker-end:url(#a)}
+  </style>
+  <defs>
+    <marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#475569"/>
+    </marker>
+  </defs>
+
+  <text x="24" y="34" class="title">Agent = LLM + Tools + LOOP</text>
+  <text x="24" y="56" class="small">RAG = seedhi rassi (one-shot). Agent = jab tak kaam na ho, loop chalta hai.</text>
+
+  <!-- RAG strip -->
+  <text x="24" y="92" class="lbl" font-weight="700">RAG (one-shot):</text>
+  <rect x="150" y="76" width="90" height="30" class="box" rx="8"/>
+  <text x="195" y="96" text-anchor="middle" class="small">query</text>
+  <rect x="270" y="76" width="90" height="30" class="box" rx="8"/>
+  <text x="315" y="96" text-anchor="middle" class="small">retrieve</text>
+  <rect x="390" y="76" width="90" height="30" class="box llm" rx="8"/>
+  <text x="435" y="96" text-anchor="middle" class="small">LLM</text>
+  <rect x="510" y="76" width="90" height="30" class="box" rx="8"/>
+  <text x="555" y="96" text-anchor="middle" class="small">answer</text>
+  <path d="M240,91 L268,91" class="arr"/>
+  <path d="M360,91 L388,91" class="arr"/>
+  <path d="M480,91 L508,91" class="arr"/>
+
+  <!-- Agent loop -->
+  <text x="24" y="150" class="lbl" font-weight="700">Agent (loop):</text>
+
+  <!-- LLM think box -->
+  <rect x="300" y="160" width="180" height="64" class="box llm" rx="10"/>
+  <text x="390" y="188" text-anchor="middle" class="lbl" font-weight="700">LLM sochta hai</text>
+  <text x="390" y="208" text-anchor="middle" class="small">"kaunsa tool + kya input?"</text>
+
+  <!-- Tool box -->
+  <rect x="300" y="300" width="180" height="64" class="box tool" rx="10"/>
+  <text x="390" y="328" text-anchor="middle" class="lbl" font-weight="700">Tool chalta hai</text>
+  <text x="390" y="348" text-anchor="middle" class="small">TOOLS[name](arg)  → result</text>
+
+  <!-- down arrow: parse -->
+  <path d="M390,224 L390,298" class="arr"/>
+  <text x="400" y="266" class="small">parse: TOOL: name | INPUT: arg</text>
+
+  <!-- up arrow: feed back -->
+  <path d="M300,332 C200,332 200,192 298,192" class="arr"/>
+  <text x="150" y="266" text-anchor="middle" class="small" fill="#16a34a">result wapas</text>
+  <text x="150" y="282" text-anchor="middle" class="small" fill="#16a34a">(loop!)</text>
+
+  <!-- ANSWER exit -->
+  <rect x="560" y="160" width="150" height="64" class="box end" rx="10"/>
+  <text x="635" y="188" text-anchor="middle" class="lbl" font-weight="700">ANSWER</text>
+  <text x="635" y="208" text-anchor="middle" class="small">loop end (terminal)</text>
+  <path d="M480,192 L558,192" class="arr"/>
+  <text x="500" y="182" class="small">done?</text>
+
+  <text x="300" y="398" class="small">max_steps = safety net (infinite loop se bacho, fixed count nahi)</text>
+</svg>
