@@ -67,6 +67,17 @@ Security ab **do-layer** hai:
 1. **Soft** — LLM khud mana karta hai (prompt-bharosa, is baar visible reasoning ke saath)
 2. **Hard** — `fetch_balance()` ke andar `CREDENTIALS` check (Day 1 ke exercise se, yahan reused) — agar LLM kabhi bypass kar bhi de, tool khud `"ACCESS DENIED"` return karega
 
+## 🐛 Gotcha — git commits GitHub contribution graph pe nahi dikh rahe the
+
+Har commit pe warning aa rahi thi: *"email configured automatically based on hostname"*. Wajah: local `git config` kabhi set hi nahi hua tha, isliye Git ne khud-ba-khud ek fake email बना diya (`vijayrana@Vijays-MacBook-Pro.local`) — jo GitHub account se **verified/linked nahi** tha. Push to ho gaya, repo mein commit bhi hai, par GitHub sirf **verified email** wale commits ko green-square (contribution) ginta hai.
+
+**Fix (ek baar, permanent):**
+```bash
+git config --global user.email "ranavj90@gmail.com"
+git config --global user.name "ranavj"
+```
+`--global` = poore machine ke liye, sab repos ke future commits ke liye. Purane commits (Day 1 + Day 2 ke shuruaati) ka email fix karne ke liye history-rewrite + force-push lagta — abhi skip kiya (risk vs benefit), aage se sab commits sahi email se jayenge.
+
 ## 🐛 Aaj ke 4 bugs (khud likhte waqt pakde)
 
 1. **`reply.startswith("Action:")`** — kabhi match nahi hota, kyunki reply hamesha `"Thought:"` se shuru hota hai. Fix: `parse_react(reply)` se `tool_name` nikaalo, uska truthiness check karo.
