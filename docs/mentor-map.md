@@ -33,5 +33,6 @@
 | Mentor session | Date | Topic | agents-mastery mein kahan | Notes |
 |----------------|------|-------|---------------------------|-------|
 | **S9 (ongoing)** | Aug 1–2 | Interview-Scheduling Agent | Day 20–21 (MCP) + Phase 2 (LangGraph) + Phase 4 (build) | Multi-node graph (fetch→availability→propose→poll-reply→parse→confirm→notify), 3 MCP servers (ATS/Calendar/Gmail), polling loop, LLM structured-output routing. **🐛 Known bug:** `routing.py route_after_parse` returns `"request_panel_availability"` but `graph.py` conditional-map me woh route missing → `all_rejected` case crash karega (mentor ka "will fix bugs" commit isi liye). |
-| S10 | _TBD_ | _(agla lecture)_ | _(insert)_ | |
-| S11 | _TBD_ | | | |
+| S10 | Aug 9 | Corrective RAG (CRAG) | Day 16 (self-correcting RAG) | `session-10/notes/` — CRAG flow + steps, Self-RAG vs CRAG comparison, agentic-RAG gif. **No code** — notebook (`simple_model_exploration.ipynb`) empty, concept-only session. |
+| S11 | Aug 9 | Agentic RAG — full pattern spectrum | Day 15 (Agentic RAG) | `session-11/code/notebook/00_base_rag.ipynb` — baseline: PyPDFLoader→RecursiveCharacterTextSplitter→Chroma→`AgenticRAGState(MessagesState)`→LangGraph `retrieve`→`generate` nodes (2-node graph, no conditional routing yet). `session-11/notes/` — 7 diagrams mapping the spectrum: naive → conditional → tool-based → prevent(-hallucination) → evaluate → decompose(-query) → agentic RAG. This is the fullest picture yet of what Day 15–16 should cover. |
+| S12 | _TBD_ | _(agla lecture)_ | _(insert)_ | |
